@@ -1,0 +1,80 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: #171717;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hero {
+    height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 7%;
+    background:
+        linear-gradient(90deg, #111 20%, transparent),
+        url("https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=1600")
+        center/cover;
+}
+
+.hero h1 {
+    font-size: 100px;
+    font-weight: 900;
+}
+
+.hero p {
+    margin: 20px 0;
+    letter-spacing: 5px;
+}
+
+section:not(.hero) {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background: #2176ad;
+}
